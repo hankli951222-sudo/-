@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>元智校園節約用水衛教：共創永續與精彩活動</title>
+    <!-- 載入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 載入 Noto Sans TC (Inter 的中文字體對應) -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* 定義元智主色調與通用字體 */
+        :root {
+            --yz-blue: #004e98; /* 接近元智藍 */
+            --yz-light: #e0f2fe; /* 淺藍背景 */
+        }
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #f8faff;
+            line-height: 1.6;
+        }
+        .yz-bg-blue {
+            background-color: var(--yz-blue);
+        }
+        .yz-text-blue {
+            color: var(--yz-blue);
+        }
+        .yz-hover-blue:hover {
+            background-color: #003d73; /* 深一點的藍色 */
+        }
+        .section-anchor {
+            scroll-margin-top: 6rem; /* 確保導航錨點不會被固定導覽列遮擋 */
+        }
+        .shadow-custom {
+            box-shadow: 0 10px 15px -3px rgba(0, 78, 152, 0.1), 0 4px 6px -2px rgba(0, 78, 152, 0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 導覽列 (Sticky Header) -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full yz-bg-blue bg-opacity-95 shadow-lg z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0">
+                    <span class="text-2xl font-black text-white">💧 元智節水行動</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#importance" class="text-white hover:text-yellow-300 px-3 py-2 rounded-md text-sm font-medium transition">水資源珍貴性</a>
+                        <a href="#personal" class="text-white hover:text-yellow-300 px-3 py-2 rounded-md text-sm font-medium transition">個人省水篇</a>
+                        <a href="#facility" class="text-white hover:text-yellow-300 px-3 py-2 rounded-md text-sm font-medium transition">設施管理篇</a>
+                        <a href="#benefits" class="bg-yellow-400 text-gray-900 px-3 py-2 rounded-full text-sm font-bold hover:bg-yellow-300 transition">節省經費福利</a>
+                    </div>
+                </div>
+                <!-- 手機版選單按鈕 (保留，但不實作複雜的菜單彈出，保持簡潔) -->
+                <div class="md:hidden">
+                    <span class="text-white text-sm">MENU</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主視覺區 (Hero Section) -->
+    <header class="pt-32 pb-20 yz-bg-blue text-white text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <p class="text-xl font-medium mb-3">元智大學 公共衛生師 宣導</p>
+            <h1 class="text-5xl sm:text-6xl font-extrabold mb-6 leading-tight">
+                節水，讓元智生活更精彩！
+            </h1>
+            <p class="text-xl opacity-90 mb-8 max-w-2xl mx-auto">
+                從校園到宿舍，點滴累積的節約，是環境永續的基石，也是學生活動更豐富的源泉。
+            </p>
+            <a href="#calculator" class="bg-yellow-400 text-gray-900 px-10 py-4 rounded-full text-lg font-bold shadow-xl hover:bg-yellow-300 transition duration-300 transform hover:scale-105">
+                立即計算您的節水效益！
+            </a>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto">
+
+        <!-- 1. 水資源的珍貴與節約的重要性 -->
+        <section id="importance" class="section-anchor py-20 px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center yz-text-blue mb-12 border-b-4 border-yellow-400 inline-block pb-1">水資源的珍貴與節約的重要性</h2>
+            <div class="grid md:grid-cols-3 gap-10 items-start">
+                <!-- 卡片 1: SDGs -->
+                <div class="bg-white p-6 rounded-xl shadow-custom h-full flex flex-col justify-start">
+                    <div class="text-6xl mb-4 text-center">🌍</div>
+                    <h3 class="text-2xl font-bold yz-text-blue mb-2">永續發展目標 (SDG 6)</h3>
+                    <p class="text-gray-600">
+                        節約用水刻不容緩。聯合國「2030永續發展目標」中，SDG 6 即是確保所有人享有水資源的永續管理與衛生。
+                    </p>
+                </div>
+                <!-- 卡片 2: 台灣缺水現況 -->
+                <div class="bg-white p-6 rounded-xl shadow-custom h-full flex flex-col justify-start">
+                    <div class="text-6xl mb-4 text-center">💧</div>
+                    <h3 class="text-2xl font-bold text-red-600 mb-2">全球排名第 18 的缺水國</h3>
+                    <p class="text-gray-600">
+                        台灣雖年降雨量高，但因地狹人稠、地形陡峭且河川短促，雨水迅速流入海洋，留存有限，導致缺水危機嚴峻。
+                    </p>
+                </div>
+                <!-- 卡片 3: 應對原則 -->
+                <div class="bg-white p-6 rounded-xl shadow-custom h-full flex flex-col justify-start">
+                    <div class="text-6xl mb-4 text-center">✅</div>
+                    <h3 class="text-2xl font-bold yz-text-blue mb-2">核心原則</h3>
+                    <p class="text-gray-600">
+                        面對氣候變遷帶來的豐枯不均，我們必須建立「當用則用、當省則省」的習慣，有效使用每一滴水。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 如何有效省水？ (個人行為篇 vs 設施管理篇 - Tabs) -->
+        <section id="howtosave" class="section-anchor py-20 px-4 sm:px-6 lg:px-8 bg-blue-50 rounded-xl">
+            <h2 class="text-4xl font-bold text-center yz-text-blue mb-12">在學校和宿舍生活中，如何有效省水？</h2>
+            
+            <!-- Tab/Accordion 容器 -->
+            <div class="max-w-4xl mx-auto">
+                
+                <!-- Tab A: 個人行為篇 -->
+                <div id="personal" class="section-anchor p-6 rounded-xl bg-white shadow-lg mb-8">
+                    <h3 class="text-3xl font-extrabold yz-text-blue mb-6 border-b pb-2">一、個人行為篇：從小處著手</h3>
+                    <div class="space-y-6">
+                        <!-- 刷牙與洗手 -->
+                        <div class="flex items-start space-x-4">
+                            <span class="text-4xl flex-shrink-0">🦷</span>
+                            <div>
+                                <h4 class="font-bold text-xl text-gray-800">洗手與刷牙</h4>
+                                <ul class="list-disc list-inside ml-4 text-gray-600 space-y-1">
+                                    <li>洗手時請先關掉水龍頭再搓洗，避免長時間流水。</li>
+                                    <li>刷牙務必使用漱口杯接水，代替水流沖洗。每次約可節省 <strong class="text-red-500">5 公升</strong> 的水量。</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 沖廁所 -->
+                        <div class="flex items-start space-x-4">
+                            <span class="text-4xl flex-shrink-0">🚽</span>
+                            <div>
+                                <h4 class="font-bold text-xl text-gray-800">沖廁所</h4>
+                                <ul class="list-disc list-inside ml-4 text-gray-600 space-y-1">
+                                    <li>務必善用雙掣式（兩段式）沖水箱，每次可省下約 <strong class="text-red-500">30 公升</strong> 的水。</li>
+                                    <li>可將裝滿水的 600ml 寶特瓶放入水箱減少沖水量（需固定好）。</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 淋浴與洗澡 -->
+                        <div class="flex items-start space-x-4">
+                            <span class="text-4xl flex-shrink-0">🚿</span>
+                            <div>
+                                <h4 class="font-bold text-xl text-gray-800">淋浴與洗澡</h4>
+                                <ul class="list-disc list-inside ml-4 text-gray-600 space-y-1">
+                                    <li><strong class="font-black text-red-500">淋浴取代盆浴，建議不超過 15 分鐘</strong>，每次可省約 <strong class="text-red-500">55 公升</strong> 的水。</li>
+                                    <li>洗澡前，用容器盛裝熱水流出前的冷水，每次約可省下 <strong class="text-red-500">9 公升</strong> (可用於沖馬桶或清潔)。</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 洗滌與清潔 -->
+                        <div class="flex items-start space-x-4">
+                            <span class="text-4xl flex-shrink-0">🧺</span>
+                            <div>
+                                <h4 class="font-bold text-xl text-gray-800">洗滌與清潔</h4>
+                                <ul class="list-disc list-inside ml-4 text-gray-600 space-y-1">
+                                    <li>洗碗/洗菜時，用盆槽盛水代替水流沖洗 (每次約省 5 公升)。</li>
+                                    <li>衣物集中一次洗，並回收除濕機或冷氣機冷凝水再利用 (澆花、拖地)。</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab B: 設施與管理篇 -->
+                <div id="facility" class="section-anchor p-6 rounded-xl bg-white shadow-lg">
+                    <h3 class="text-3xl font-extrabold yz-text-blue mb-6 border-b pb-2">二、設施與管理篇：認識節水器具與查漏</h3>
+                    <div class="space-y-6">
+                        <!-- 省水標章 -->
+                        <div class="flex items-start space-x-4">
+                            <span class="text-4xl flex-shrink-0">🔖</span>
+                            <div>
+                                <h4 class="font-bold text-xl text-gray-800">善用省水標章產品</h4>
+                                <p class="text-gray-600">
+                                    我們應選用已通過省水標章認證的產品，如省水水龍頭、省水馬桶、兩段式沖水器或省水洗衣機等，以最少水量達到原設計功能。
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- 定期巡檢與維修 -->
+                        <div class="flex items-start space-x-4">
+                            <span class="text-4xl flex-shrink-0 text-red-500">⚠️</span>
+                            <div>
+                                <h4 class="font-bold text-xl text-gray-800">定期巡檢與維修：漏水就是漏錢！</h4>
+                                <p class="text-gray-600">
+                                    發現滴水的水龍頭、滲水的水管、或漏水的馬桶，都應該<strong class="font-bold">立即報修</strong>！如果每分鐘漏水超過 1.5 公升，每天可能浪費 <strong class="text-red-500">2.2 公噸</strong> 的水。
+                                </p>
+                                <!-- 行動呼籲：報修 -->
+                                <a href="#" class="mt-3 inline-block bg-red-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-red-600 transition duration-300">
+                                    發現漏水？立即通報維修！
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- 雨水回收利用 -->
+                        <div class="flex items-start space-x-4">
+                            <span class="text-4xl flex-shrink-0">🌧️</span>
+                            <div>
+                                <h4 class="font-bold text-xl text-gray-800">雨水回收利用</h4>
+                                <p class="text-gray-600">
+                                    學校可規劃雨水收集系統，將雨水處理後作為澆灌綠地、沖洗廁所或洗地板的雜用水。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 3. 節約用水帶來的具體效益 (學生活動連結) -->
+        <section id="benefits" class="section-anchor py-20 px-4 sm:px-6 lg:px-8 bg-yellow-50 rounded-xl">
+            <h2 class="text-4xl font-bold text-center text-yellow-800 mb-12">節約用水帶來的具體效益：豐富學生活動！</h2>
+            <p class="text-center text-lg max-w-3xl mx-auto mb-10 text-gray-700">
+                節水不僅是對地球的貢獻，更是實實在在的經濟效益！省下來的經費，將回饋給各位，讓元智的學生活動更加盛大精彩！
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- 效益卡片 1: 冬至暖心夜 -->
+                <div class="bg-white p-6 rounded-2xl shadow-custom border-t-4 border-yellow-500">
+                    <div class="text-6xl mb-4">🍲</div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-2">冬至暖心夜 (YZU Warm Night)</h3>
+                    <p class="text-gray-600 mb-4">
+                        這是宿服組與宿舍自治會特別為住宿生準備的溫暖湯圓活動。
+                    </p>
+                    <p class="font-semibold text-yellow-700">
+                        ➡️ 節水貢獻：經費節省後，學校將能提供<strong class="text-red-500">更豐盛、更多樣化的湯圓與配料</strong>，讓這份溫暖和祝福更加充足！
+                    </p>
+                </div>
+                <!-- 效益卡片 2: 麵包節晚會 -->
+                <div class="bg-white p-6 rounded-2xl shadow-custom border-t-4 border-yellow-500">
+                    <div class="text-6xl mb-4">🎉</div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-2">元智宿舍有情公益晚會 (麵包節)</h3>
+                    <p class="text-gray-600 mb-4">
+                        包含社團表演、趣味遊戲攤位及各種互動活動。
+                    </p>
+                    <p class="font-semibold text-yellow-700">
+                        ➡️ 節水貢獻：累積的盈餘可投入，使<strong class="text-red-500">社團表演更盛大、遊戲攤位設計更豪華</strong>，甚至增加福利品或獎品數量與品質！
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 節水效益計算器 (Calculator Section) -->
+        <section id="calculator" class="section-anchor py-20 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto bg-white p-8 rounded-2xl shadow-custom border-l-8 border-yz-blue">
+                <h2 class="text-3xl font-bold yz-text-blue mb-6">您的節水效益計算器</h2>
+                <p class="mb-6 text-gray-600">請勾選您願意改變的節水行為，看看一年能為元智省下多少水資源！</p>
+                
+                <div id="water-saving-options" class="space-y-4">
+                    <!-- 選項 1: 刷牙用漱口杯 (5L/次) -->
+                    <label class="flex items-center p-4 bg-blue-50 rounded-lg cursor-pointer hover:bg-blue-100 transition">
+                        <input type="checkbox" data-save="5" data-freq="730" class="w-5 h-5 text-yz-blue border-gray-300 rounded focus:ring-yz-blue">
+                        <span class="ml-3 text-lg font-medium text-gray-700">
+                            刷牙改用漱口杯 (每次省 5 L)
+                        </span>
+                    </label>
+
+                    <!-- 選項 2: 善用二段式馬桶 (30L/次) - 假設每天使用 4 次 -->
+                    <label class="flex items-center p-4 bg-blue-50 rounded-lg cursor-pointer hover:bg-blue-100 transition">
+                        <input type="checkbox" data-save="30" data-freq="1460" class="w-5 h-5 text-yz-blue border-gray-300 rounded focus:ring-yz-blue">
+                        <span class="ml-3 text-lg font-medium text-gray-700">
+                            善用二段式馬桶 (假設每日省 30 L)
+                        </span>
+                    </label>
+
+                    <!-- 選項 3: 淋浴取代盆浴 (55L/次) - 假設每周 7 次 -->
+                    <label class="flex items-center p-4 bg-blue-50 rounded-lg cursor-pointer hover:bg-blue-100 transition">
+                        <input type="checkbox" data-save="55" data-freq="365" class="w-5 h-5 text-yz-blue border-gray-300 rounded focus:ring-yz-blue">
+                        <span class="ml-3 text-lg font-medium text-gray-700">
+                            淋浴取代盆浴 (每次省 55 L)
+                        </span>
+                    </label>
+                    
+                    <!-- 選項 4: 盛裝洗澡前冷水 (9L/次) - 假設每周 7 次 -->
+                    <label class="flex items-center p-4 bg-blue-50 rounded-lg cursor-pointer hover:bg-blue-100 transition">
+                        <input type="checkbox" data-save="9" data-freq="365" class="w-5 h-5 text-yz-blue border-gray-300 rounded focus:ring-yz-blue">
+                        <span class="ml-3 text-lg font-medium text-gray-700">
+                            洗澡時盛裝熱水流出前的冷水 (每次省 9 L)
+                        </span>
+                    </label>
+                </div>
+                
+                <!-- 結果顯示區 -->
+                <div class="mt-8 pt-6 border-t border-gray-200">
+                    <p class="text-xl font-semibold mb-2 yz-text-blue">您的年度節水潛力：</p>
+                    <div class="bg-yellow-100 p-4 rounded-lg flex justify-between items-center">
+                        <span class="text-2xl sm:text-4xl font-extrabold text-red-600" id="total-saving-liters">0</span>
+                        <span class="text-xl sm:text-3xl font-extrabold text-red-600">公升 (L) / 年</span>
+                    </div>
+                    <p class="mt-3 text-sm text-gray-500">
+                        * 計算基準：漱口杯為每天 2 次，二段式馬桶為每天 4 次，淋浴/盛水為每年 365 次 (假設您每天洗澡)。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. 總結與公共衛生師的呼籲 -->
+        <section class="py-20 px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6">共建永續、恬靜、舒適的元智校園</h2>
+            <p class="text-xl max-w-3xl mx-auto text-gray-700 mb-8">
+                節約用水不是一時的口號，而是需要大家養成習慣，從點滴做起。讓我們一起行動起來，不僅守護珍貴的水資源，也為我們的校園生活創造更美好的回憶與福利！
+            </p>
+            <div class="text-lg font-semibold text-gray-800">
+                — 公共衛生師 敬上
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- 底部資訊 (Footer) -->
+    <footer class="yz-bg-blue py-10 mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-white text-center">
+            <p class="mb-4 text-sm opacity-80">元智大學．宿服組與公共衛生宣導部門 聯合製作</p>
+            <p class="text-xs opacity-60">
+                免責聲明：本網頁數據僅供教育參考，實際節水量可能因個人習慣與設施條件而異。
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for smooth scrolling and the savings calculator
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Smooth Scrolling for Navigation
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 2. Water Saving Calculator Logic
+            const calculatorDiv = document.getElementById('water-saving-options');
+            const totalSavingDisplay = document.getElementById('total-saving-liters');
+            const checkboxes = calculatorDiv.querySelectorAll('input[type="checkbox"]');
+
+            /**
+             * Calculates the total annual water saving based on selected options.
+             */
+            function calculateSavings() {
+                let totalLiters = 0;
+                
+                checkboxes.forEach(checkbox => {
+                    if (checkbox.checked) {
+                        // data-save: liter saved per event (L)
+                        const savePerEvent = parseInt(checkbox.getAttribute('data-save'));
+                        // data-freq: assumed frequency per year (times/year)
+                        const annualFrequency = parseInt(checkbox.getAttribute('data-freq')); 
+                        
+                        // Total saving from this option = L/event * events/year
+                        totalLiters += savePerEvent * annualFrequency;
+                    }
+                });
+
+                // Update display with formatted number
+                totalSavingDisplay.textContent = totalLiters.toLocaleString('zh-TW'); 
+            }
+
+            // Attach event listener to all checkboxes
+            checkboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', calculateSavings);
+            });
+
+            // Initialize the calculator display
+            calculateSavings(); 
+        });
+    </script>
+</body>
+</html>
